@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "organizador-boletos-python"
+version = "1.0.0"
+description = "Agenda de pagamentos a partir de CSV de boletos/faturas: alertas de vencimento e totais por mês, só com a biblioteca padrão"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Gianlucas Santos" }]
+dependencies = []
+
+[project.scripts]
+organizador-boletos = "organizador_boletos:main"
+
+[tool.setuptools]
+py-modules = ["organizador_boletos"]
