@@ -48,15 +48,13 @@ class TestParseValor(unittest.TestCase):
 
     def test_valor_invalido(self):
         for texto in ("abc", "", "R$", "1,234", "12.34.56,789"):
-            with self.subTest(texto=texto):
-                with self.assertRaises(ValueError):
-                    parse_valor(texto)
+            with self.subTest(texto=texto), self.assertRaises(ValueError):
+                parse_valor(texto)
 
     def test_zero_e_negativo_rejeitados(self):
         for texto in ("0,00", "-50,00", "R$ -10,00"):
-            with self.subTest(texto=texto):
-                with self.assertRaises(ValueError):
-                    parse_valor(texto)
+            with self.subTest(texto=texto), self.assertRaises(ValueError):
+                parse_valor(texto)
 
 
 class TestParseData(unittest.TestCase):
@@ -73,9 +71,8 @@ class TestParseData(unittest.TestCase):
 
     def test_data_invalida(self):
         for texto in ("", "amanhã", "2026/12/25", "25-13-2026"):
-            with self.subTest(texto=texto):
-                with self.assertRaises(ValueError):
-                    parse_data(texto)
+            with self.subTest(texto=texto), self.assertRaises(ValueError):
+                parse_data(texto)
 
 
 class TestFormatarValor(unittest.TestCase):
