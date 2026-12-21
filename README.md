@@ -1,6 +1,8 @@
 # Organizador de boletos em Python
 
-![Python](https://img.shields.io/badge/python-3.10%2B-blue?logo=python&logoColor=white) ![dependências](https://img.shields.io/badge/depend%C3%AAncias-nenhuma-brightgreen) [![testes](https://github.com/ARGENTUM21/organizador-boletos-python/actions/workflows/testes.yml/badge.svg)](https://github.com/ARGENTUM21/organizador-boletos-python/actions/workflows/testes.yml)
+![Organizador de Boletos](docs/capa.svg)
+
+![Python](https://img.shields.io/badge/python-3.10%2B-blue?logo=python&logoColor=white) ![dependências](https://img.shields.io/badge/depend%C3%AAncias-nenhuma-brightgreen) [![testes](https://github.com/ARGENTUM21/organizador-boletos-python/actions/workflows/testes.yml/badge.svg)](https://github.com/ARGENTUM21/organizador-boletos-python/actions/workflows/testes.yml) ![licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green) ![testes](https://img.shields.io/badge/testes-27%20testes-brightgreen)
 
 Agenda de pagamentos a partir de um CSV de boletos/faturas: lista ordenada
 por vencimento, alertas do que está vencido, vence hoje ou vence nos
